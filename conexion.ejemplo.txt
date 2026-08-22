@@ -1,0 +1,34 @@
+# ============================================================================
+# PLANTILLA DE CONEXION - POS_ISTLC
+# ============================================================================
+#
+# COMO SE USA:
+#   1. Copie este archivo y pongale el nombre  conexion.txt
+#      (debe quedar en esta misma carpeta, junto a POS_ISTLC.slnx)
+#   2. Descomente UNA sola linea (quitele el # del inicio) y cambie el
+#      nombre del servidor por el de la computadora donde esta trabajando.
+#
+# COMO SABER EL NOMBRE DEL SERVIDOR:
+#   Abra SSMS, conectese y ejecute:   SELECT @@SERVERNAME
+#   Tambien aparece en la ventana "Conectar al servidor" de SSMS.
+#
+# IMPORTANTE: conexion.txt NO se sube a GitHub (esta en .gitignore).
+#             Cada computadora tiene el suyo. Asi la contrasena del servidor
+#             nunca queda publicada en el repositorio.
+#
+# Si no existe conexion.txt, el programa usa la cadena que esta escrita en
+# Data_POS_ISTLC\ConexionBD.cs (la de la computadora de casa).
+# ============================================================================
+
+
+# --- Opcion 1: Autenticacion de Windows (la mas comun en el laboratorio) ---
+# Data Source=NOMBRE-DEL-SERVIDOR;Initial Catalog=POS_ISTLC;Integrated Security=True;TrustServerCertificate=True;
+
+# --- Opcion 2: SQL Server Express (instancia con nombre) ---
+# Data Source=NOMBRE-PC\SQLEXPRESS;Initial Catalog=POS_ISTLC;Integrated Security=True;TrustServerCertificate=True;
+
+# --- Opcion 3: Usuario y contrasena de SQL Server ---
+# Data Source=NOMBRE-PC\SQLEXPRESS;Initial Catalog=POS_ISTLC;User ID=sa;Password=ESCRIBA_SU_CLAVE;TrustServerCertificate=True;
+
+# --- Opcion 4: SQL Server instalado en la misma maquina, instancia por defecto ---
+# Data Source=localhost;Initial Catalog=POS_ISTLC;Integrated Security=True;TrustServerCertificate=True;

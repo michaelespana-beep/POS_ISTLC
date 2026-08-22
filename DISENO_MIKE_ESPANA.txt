@@ -1,0 +1,13 @@
+VERSIÓN DE INTERFAZ: MIKE ESPAÑA
+================================
+
+Tema visual: azul petróleo, turquesa y fondos claros.
+Distribución principal: navegación y formularios mediante panel lateral.
+
+Se modificaron únicamente las interfaces de:
+- Inicio de sesión
+- Menú principal
+- Clientes
+- Productos
+
+La lógica, controladores, modelos, procedimientos y conexión se mantuvieron sin cambios.

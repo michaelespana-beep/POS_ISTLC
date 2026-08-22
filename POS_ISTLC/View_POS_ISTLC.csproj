@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>enable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Controller_POS_ISTLC\Controller_POS_ISTLC.csproj" />
+    <ProjectReference Include="..\MODEL_POS_ISTLC\MODEL_POS_ISTLC.csproj" />
+  </ItemGroup>
+
+</Project>

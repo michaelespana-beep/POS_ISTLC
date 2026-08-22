@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="POS_ISTLC/View_POS_ISTLC.csproj" />
+  <Project Path="Controller_POS_ISTLC/Controller_POS_ISTLC.csproj" />
+  <Project Path="Data_POS_ISTLC/Data_POS_ISTLC.csproj" />
+  <Project Path="MODEL_POS_ISTLC/MODEL_POS_ISTLC.csproj" />
+</Solution>
