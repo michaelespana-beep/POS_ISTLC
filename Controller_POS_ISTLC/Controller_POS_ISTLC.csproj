@@ -7,6 +7,10 @@
   </PropertyGroup>
 
   <ItemGroup>
+    <PackageReference Include="QuestPDF" Version="2026.7.3" />
+  </ItemGroup>
+
+  <ItemGroup>
     <ProjectReference Include="..\Data_POS_ISTLC\Data_POS_ISTLC.csproj" />
     <ProjectReference Include="..\MODEL_POS_ISTLC\MODEL_POS_ISTLC.csproj" />
   </ItemGroup>
